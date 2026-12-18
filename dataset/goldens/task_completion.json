@@ -1,0 +1,7 @@
+[
+  {
+    "input": "Track my order ORD-1042",
+    "expected_output": "The order is shipped and expected to arrive on 2026-05-13.",
+    "expected_tools": ["track_order"]
+  }
+]

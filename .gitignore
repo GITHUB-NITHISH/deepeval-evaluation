@@ -1,0 +1,38 @@
+# 1. Environment variables and secrets
+.env
+.env.*
+
+# 2. Python virtual environments
+venv*/
+.venv/
+env/
+
+# 3. Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 4. Pytest cache and coverage
+.pytest_cache/
+
+# 5. DeepEval generated files
+.deepeval/
+.deepeval-cache.json
+.latest_run_full.json
+.latest_test_run.json
+
+# 6. Logs
+*.log
+logs/
+
+# 7. Generated evaluation reports
+reports/
+
+# 8. IDE configurations
+.vscode/
+.idea/
+
+# 9. Python package build files
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,25 @@
+SERVICE AGREEMENT
+
+Clause 1: Payment Terms
+
+The customer shall pay the service provider within
+30 calendar days of receiving a valid invoice.
+
+Clause 2: Termination
+
+Either party may terminate this agreement by giving
+30 days written notice to the other party.
+
+Clause 3: Confidentiality
+
+Both parties shall protect confidential information
+received during the agreement.
+
+Confidential information shall not be disclosed to
+third parties without prior written consent, except
+where disclosure is legally required.
+
+Clause 4: Liability
+
+Neither party shall be liable for indirect or
+consequential damages, except where prohibited by law.

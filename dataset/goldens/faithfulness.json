@@ -1,0 +1,10 @@
+
+[
+    {
+        "input": "How can either party terminate the agreement?",
+        "expected_output": "Either party may terminate the agreement by giving 30 days written notice.",
+        "context": [
+            "Either party may terminate this agreement by giving 30 days written notice to the other party."
+        ]
+    }
+]
