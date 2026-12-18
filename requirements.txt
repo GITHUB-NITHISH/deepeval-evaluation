@@ -6,3 +6,8 @@ langchain-core
 langchain-mcp-adapters
 openai
 python-dotenv
+
+langchain-text-splitters
+langchain-community
+langchain-chroma
+pypdf
